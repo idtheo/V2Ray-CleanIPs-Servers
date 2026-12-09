@@ -1,4 +1,4 @@
 FETCH FAILED
-https://free-sub.indevs.in/shield?t=1796752373
-UTC: 2026-12-08 17:53:05
+https://free-sub.indevs.in/shield?t=1796786793
+UTC: 2026-12-09 03:26:46
 
